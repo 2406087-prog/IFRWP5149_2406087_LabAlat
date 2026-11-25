@@ -1,0 +1,28 @@
+<mxfile host="65bd71144e">
+    <diagram id="Ae_1ED1dTWTREuyk6hh4" name="Page-1">
+        <mxGraphModel dx="1443" dy="775" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title_sia_class" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;" value="P07 SIA Kandidat Class (Perangkat Pendamping - NIM 2406087)" vertex="1">
+                    <mxGeometry height="28" width="760" x="70" y="25" as="geometry"/>
+                </mxCell>
+                <mxCell id="sub_sia_class" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" value="Acuan kandidat class SIA untuk sequence input nilai (SIA-UC08) sampai lihat KHS (SIA-UC09)" vertex="1">
+                    <mxGeometry height="22" width="760" x="70" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_nilai" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Nilai Mata Kuliah" vertex="1">
+                    <mxGeometry height="170" width="280" x="120" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_nilai_attr" parent="cls_nilai" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;overflow=fill;rotatable=0;fontSize=11;" value="- semester&#xa;- nilaiAngka&#xa;- nilaiHuruf&#xa;- statusPublikasi" vertex="1">
+                    <mxGeometry height="82" width="280" y="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_nilai_mth" parent="cls_nilai" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;overflow=fill;rotatable=0;fontSize=11;" value="+ inputNilai()&#xa;+ publikasikan()" vertex="1">
+                    <mxGeometry height="60" width="280" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="note_sia_class" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;spacing=8;fontSize=11;" value="Catatan: Lengkapi class domain SIA lain sesuai arsip/tugas SIA sebelumnya&#xa;(misalnya Mahasiswa, Dosen, Mata Kuliah) tanpa menjadikan KHS sebagai class domain." vertex="1">
+                    <mxGeometry height="90" width="430" x="460" y="120" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
