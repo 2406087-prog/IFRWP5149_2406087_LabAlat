@@ -1,0 +1,99 @@
+<mxfile host="65bd71144e">
+    <diagram id="Wbb4rI8bYXPKs_x_Zdhr" name="Page-1">
+        <mxGraphModel dx="1073" dy="781" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="t2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" value="&lt;b&gt;Sequence Diagram SIA 2 - Siklus Pelaporan Inventaris Aset &amp; Jurnal Keuangan&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="30" width="640" x="280" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="a2" parent="1" style="shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;spacingTop=36;outlineConnect=0;size=40;" value="Kepala Lab /&#xa;Bag. Keuangan" vertex="1">
+                    <mxGeometry height="560" width="40" x="80" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="b2" parent="1" style="shape=umlLifeline;participant=umlBoundary;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;spacingTop=36;outlineConnect=0;size=40;" value="Form Laporan&#xa;SIA Lab" vertex="1">
+                    <mxGeometry height="560" width="50" x="250" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="act2_b" parent="b2" style="html=1;points=[];perimeter=orthogonalPerimeter;" value="" vertex="1">
+                    <mxGeometry height="450" width="10" x="20" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" parent="1" style="shape=umlLifeline;participant=umlControl;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;spacingTop=36;outlineConnect=0;size=40;" value="LaporanSIA&#xa;Controller" vertex="1">
+                    <mxGeometry height="560" width="50" x="470" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="act2_c" parent="c2" style="html=1;points=[];perimeter=orthogonalPerimeter;" value="" vertex="1">
+                    <mxGeometry height="390" width="10" x="20" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2_alat" parent="1" style="shape=umlLifeline;participant=umlEntity;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;spacingTop=36;outlineConnect=0;size=40;" value="Master Inventaris&#xa;(Tabel Alat)" vertex="1">
+                    <mxGeometry height="560" width="50" x="690" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2_jurnal" parent="1" style="shape=umlLifeline;participant=umlEntity;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;spacingTop=36;outlineConnect=0;size=40;" value="Tabel Jurnal &amp;&#xa;Buku Besar" vertex="1">
+                    <mxGeometry height="560" width="50" x="920" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_m1" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" value="1: pilihPeriodeLaporan(tglAwal, tglAkhir)">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <mxPoint x="100" y="145" as="sourcePoint"/>
+                        <mxPoint x="270" y="145" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="s2_m2" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" value="2: generateLaporanSIA(tglAwal, tglAkhir)">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <mxPoint x="280" y="175" as="sourcePoint"/>
+                        <mxPoint x="490" y="175" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="s2_m3" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" value="3: getRekapMutasiAsetAlat(periode)">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <mxPoint x="500" y="215" as="sourcePoint"/>
+                        <mxPoint x="715" y="215" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="s2_m4" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" value="4: dataSaldoFisik &amp; NilaiAset">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <mxPoint x="715" y="250" as="sourcePoint"/>
+                        <mxPoint x="500" y="250" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="s2_m5" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" value="5: getJurnalUmum &amp; SaldoPendapatanDenda(periode)">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <mxPoint x="500" y="295" as="sourcePoint"/>
+                        <mxPoint x="945" y="295" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="s2_m6" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" value="6: dataJurnal &amp; RekapBukuBesar">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <mxPoint x="945" y="335" as="sourcePoint"/>
+                        <mxPoint x="500" y="335" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="s2_m7" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" value="7: rekonsiliasiFisikDenganBukuBesar()">
+                    <mxGeometry relative="1" width="80" x="0.1" y="20" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="560" y="375"/>
+                            <mxPoint x="560" y="410"/>
+                        </Array>
+                        <mxPoint x="500" y="375" as="sourcePoint"/>
+                        <mxPoint x="500" y="410" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="s2_m8" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" value="8: tampilkanLaporanKeuangan &amp; Aset()">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <mxPoint x="490" y="455" as="sourcePoint"/>
+                        <mxPoint x="280" y="455" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="s2_m9" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" value="9: cetak / exportLaporanPDF()">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <mxPoint x="100" y="495" as="sourcePoint"/>
+                        <mxPoint x="270" y="495" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="s2_m10" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" value="10: fileLaporanSIA">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <mxPoint x="270" y="535" as="sourcePoint"/>
+                        <mxPoint x="100" y="535" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
